@@ -1,3 +1,7 @@
+---
+description: "Overview of 1Vision IoT Link: what it does, requirements and where to get it on Microsoft AppSource."
+---
+
 # 1Vision IoT Link
 
 ![](../../assets/img/tile-iot-link.webp){ .app-icon }

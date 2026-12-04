@@ -1,3 +1,7 @@
+---
+description: "Privacy statement for the 1Vision365 apps and documentation."
+---
+
 # Privacy policy
 
 _Last updated: 2026-10-10_

@@ -1,3 +1,7 @@
+---
+description: "How to install and set up 1Vision IoT-2-PrintVis Adapter for ifm moneo in Microsoft Dynamics 365 Business Central, step by step."
+---
+
 # Installation
 
 <!-- agent:begin installation -->

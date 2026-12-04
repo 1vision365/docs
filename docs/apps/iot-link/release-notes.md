@@ -1,3 +1,7 @@
+---
+description: "Release notes for 1Vision IoT Link: new features, improvements and fixes per version."
+---
+
 # Release notes
 
 Newest first.

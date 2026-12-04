@@ -1,3 +1,7 @@
+---
+description: "Features of 1Vision IoT-2-PrintVis Adapter for Moxa for Microsoft Dynamics 365 Business Central."
+---
+
 # Features
 
 <!-- agent:begin features -->

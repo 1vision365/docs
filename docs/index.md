@@ -1,3 +1,7 @@
+---
+description: "Documentation for the 1Vision365 apps for Microsoft Dynamics 365 Business Central: IoT Link, IoT-2-PrintVis Connector and adapters."
+---
+
 <span class="v-eyebrow">Documentation</span>
 
 # 1Vision365 app documentation

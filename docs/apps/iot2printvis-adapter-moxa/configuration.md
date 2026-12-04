@@ -1,3 +1,7 @@
+---
+description: "How to configure 1Vision IoT-2-PrintVis Adapter for Moxa in Business Central: setup fields, options and recommended values."
+---
+
 # Configuration
 
 <!-- agent:begin configuration -->
