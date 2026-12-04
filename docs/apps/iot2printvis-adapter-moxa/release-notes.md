@@ -1,3 +1,7 @@
+---
+description: "Release notes for 1Vision IoT-2-PrintVis Adapter for Moxa: new features, improvements and fixes per version."
+---
+
 # Release notes
 
 Newest first.
