@@ -1,3 +1,7 @@
+---
+description: "Troubleshooting 1Vision IoT-2-PrintVis Adapter for ifm moneo: common symptoms, causes and solutions."
+---
+
 # Troubleshooting
 
 <!-- agent:begin troubleshooting -->

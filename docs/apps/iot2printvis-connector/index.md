@@ -1,3 +1,7 @@
+---
+description: "Overview of 1Vision IoT-2-PrintVis Connector: what it does, requirements and where to get it on Microsoft AppSource."
+---
+
 # 1Vision IoT-2-PrintVis Connector
 
 ![](../../assets/img/tile-connector.webp){ .app-icon }

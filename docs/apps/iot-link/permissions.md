@@ -1,3 +1,7 @@
+---
+description: "Permissions and permission sets needed to use 1Vision IoT Link in Business Central."
+---
+
 # Permissions
 
 <!-- agent:begin permissions -->

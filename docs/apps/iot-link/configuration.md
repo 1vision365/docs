@@ -1,3 +1,7 @@
+---
+description: "How to configure 1Vision IoT Link in Business Central: setup fields, options and recommended values."
+---
+
 # Configuration
 
 <!-- agent:begin configuration -->

@@ -1,3 +1,7 @@
+---
+description: "Features of 1Vision IoT Link for Microsoft Dynamics 365 Business Central."
+---
+
 # Features
 
 <!-- agent:begin features -->

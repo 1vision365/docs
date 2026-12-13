@@ -1,3 +1,7 @@
+---
+description: "Features of 1Vision IoT-2-PrintVis Adapter for ifm moneo for Microsoft Dynamics 365 Business Central."
+---
+
 # Features
 
 <!-- agent:begin features -->

@@ -1,3 +1,7 @@
+---
+description: "Overview of 1Vision IoT-2-PrintVis Adapter for Moxa: what it does, requirements and where to get it on Microsoft AppSource."
+---
+
 # 1Vision IoT-2-PrintVis Adapter - Moxa
 
 ![](../../assets/img/tile-moxa.webp){ .app-icon }

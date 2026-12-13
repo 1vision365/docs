@@ -1,3 +1,7 @@
+---
+description: "Permissions and permission sets needed to use 1Vision IoT-2-PrintVis Connector in Business Central."
+---
+
 # Permissions
 
 <!-- agent:begin permissions -->

@@ -1,3 +1,7 @@
+---
+description: "Release notes of all 1Vision365 apps for Microsoft Dynamics 365 Business Central."
+---
+
 # Release notes
 
 What is new in the 1Vision365 apps, newest release first. All apps share the release number. An app that is not mentioned under a release did not change.

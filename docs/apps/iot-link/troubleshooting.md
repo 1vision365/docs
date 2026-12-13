@@ -1,3 +1,7 @@
+---
+description: "Troubleshooting 1Vision IoT Link: common symptoms, causes and solutions."
+---
+
 # Troubleshooting
 
 <!-- agent:begin troubleshooting -->
