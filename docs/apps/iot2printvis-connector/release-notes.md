@@ -8,6 +8,12 @@ Newest first.
 
 <!-- agent:begin release-notes -->
 
+## 28.5.501 — 14 December 2026
+
+### New
+
+- You can now mark a shop floor tile button as **No Idle Time** on the Shop Floor Metro/App X-Ref. While an operation with that unit of measure runs on the cost center, no idle time is registered, exactly as for a makeready unit. Use this for units where the machine may stand still, for example Cleanline.
+
 ## 28.5.497 — 20 November 2026
 
 ### New
