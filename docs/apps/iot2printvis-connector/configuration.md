@@ -128,4 +128,19 @@ On the **Unit of Measure Card**, **Extra Work Codes** or **Shop Floor Metro X-Re
 If more than one setting applies, the connector uses the most specific one: the work code button on the Shop Floor Metro/App X-Ref, then the Extra Work Code, then the Unit of Measure.
 
 The applied mode and any suppressed quantity are visible on **Labor Entries** and the **Shop Floor Journal List**, in the fields **IoT Qty. Reg. Mode Applied** and **IoT Suppressed Qty.**. While a registration is not in **Register** mode, the live counter on the electronic job ticket pauses instead of counting up.
+
+## No idle time per unit of measure
+
+By default, the connector does not register idle time while a makeready operation is running. For other units where the machine may stand still, for example Cleanline, you can switch off idle time registration per tile button:
+
+1. Open the **Shop Floor Metro X-Ref** for the cost center.
+2. Find the line of type unit of measure for the unit you want.
+3. Turn on **No Idle Time**.
+
+| Field | Description |
+|---|---|
+| **No Idle Time** | Specifies that no idle time is registered while an operation with this unit of measure is running on this cost center, exactly as for a makeready unit. |
+
+Idle time counting resumes once the next operation starts.
+
 <!-- agent:end configuration -->

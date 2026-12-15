@@ -14,6 +14,10 @@ For the full details per app, open the release notes of that app:
 
 <!-- agent:begin release-overview -->
 
+## 28.5.501 — 14 December 2026
+
+- **IoT-2-PrintVis Connector** ([details](apps/iot2printvis-connector/release-notes.md)): new **No Idle Time** setting on the Shop Floor Metro/App X-Ref, so no idle time is registered while an operation with that unit of measure runs, for example Cleanline.
+
 ## 28.5.497 — 20 November 2026
 
 - **IoT-2-PrintVis Connector** ([details](apps/iot2printvis-connector/release-notes.md)): you can now set an **Idle Time Unit of Measure** on the cost center so idle time lines are posted under that unit instead of the unit of the operation.
