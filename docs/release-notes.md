@@ -14,6 +14,10 @@ For the full details per app, open the release notes of that app:
 
 <!-- agent:begin release-overview -->
 
+## 28.5.519 — 30 December 2026
+
+- **IoT-2-PrintVis Connector** ([details](apps/iot2printvis-connector/release-notes.md)): idle time registration and the automatic switch to production now use the status of the device's counter channel, so a stale status record on another channel no longer starts idle time that never closes; a device without a linked cost center no longer picks up the settings of another machine.
+
 ## 28.5.509 — 28 December 2026
 
 - **IoT-2-PrintVis Connector** ([details](apps/iot2printvis-connector/release-notes.md)): users with delete permission can now delete idle time registrations (including their comment text) after a confirmation, processed ones only in debug mode; **Extra Used Qty.** on a waste entry now follows the conversion factor.
