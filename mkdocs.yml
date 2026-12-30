@@ -94,4 +94,6 @@ nav:
           - Release notes: apps/iot2printvis-adapter-moxa/release-notes.md
           - Troubleshooting: apps/iot2printvis-adapter-moxa/troubleshooting.md
   - Support: support.md
-  - Privacy: privacy.md
+  - Privacy:
+      - Apps and documentation: privacy.md
+      - Change Agent: privacy/changeagent.md
