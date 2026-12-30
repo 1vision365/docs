@@ -8,6 +8,13 @@ Newest first.
 
 <!-- agent:begin release-notes -->
 
+## 28.5.519 — 30 December 2026
+
+### Fixed
+
+- Idle time registration and the automatic switch to production now use the status of the device's **Counter Channel**. Previously the connector took the first status record of the device, so a stale record on another channel, last updated long ago and still marked as stopped, could start idle time that never closed while the counter kept counting. If the counter channel has no status record yet, or no counter channel is set (-1), the first status record is used as before.
+- A machine without a linked cost center, or a cost center that no longer matches, no longer uses the idle time settings of the previously checked machine.
+
 ## 28.5.501 — 14 December 2026
 
 ### New

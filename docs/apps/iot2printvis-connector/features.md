@@ -38,7 +38,7 @@ Switch signals can select the work code of a machine. You define which combinati
 
 ## Automatic switch to production
 
-Normally the operator switches a job from setup to production on the electronic job ticket. The connector can do this automatically. When **Auto Switch to Production Mode** is on for the cost center and the machine speed stays above the **Production Speed Threshold** for the **Speed Duration Threshold (sec)**, the job switches to production. This only happens while the active process is a setup process.
+Normally the operator switches a job from setup to production on the electronic job ticket. The connector can do this automatically. When **Auto Switch to Production Mode** is on for the cost center and the machine speed stays above the **Production Speed Threshold** for the **Speed Duration Threshold (sec)**, the job switches to production. This only happens while the active process is a setup process. The speed comes from the status of the device's **Counter Channel**; if that channel has no status record yet, the first status record of the device is used.
 
 ## Idle time registration and job costing
 
@@ -49,6 +49,8 @@ The counter signals normally only record the counter value when the operator sta
 3. Outside the grace period, the entry uses the **Idle Time Reason Code**, which requires comments. The operator gets the notification **A shop floor entry has been created for unaccounted idle time** with the action **Complete entries now**. The action opens the page where the operator enters the comments.
 4. If the job is still running when the machine starts again, the connector creates a new shop floor entry for the current operation. This completes the cycle of accountable time.
 5. The operator can stop a job, but cannot complete it while there are idle time entries to account for. Business Central shows the message "There are 1 or more shop floor entries that have unaccounted idle time. Please handle these Idle Time entries first before completing the job."
+
+Idle time works on the status of the CIM device's **Counter Channel**. If the counter channel has no status record yet, or no counter channel is set (-1), the connector uses the first status record of the device. The connector only uses the idle time settings of the cost center linked to the device; a device without a linked cost center gets no idle time registration.
 
 !!! note
     Timing depends on the delay between the layers. If the device sends counter values every 30 seconds and the counter on the job ticket also updates every 30 seconds, a machine can stand still for 30 to 60 seconds before the process triggers.
