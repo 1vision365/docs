@@ -4,7 +4,7 @@ description: "Privacy statement for the 1Vision365 apps and documentation."
 
 # Privacy policy
 
-_Last updated: 2026-10-10_
+_Last updated: 2026-12-30_
 
 This is the privacy policy for this documentation site (docs.1vision365.com) and for the 1Vision365 apps for Microsoft Dynamics 365 Business Central described here: 1Vision IoT Link, 1Vision IoT-2-PrintVis Connector, and the ifm moneo and Moxa device adapters.
 
@@ -16,7 +16,7 @@ For the privacy policy of our corporate website, 1vision365.com, see [1vision365
 |---|---|
 | **Company** | 1Vision365 B.V. |
 | **Address** | Lotusvliet 22, 3545 DH Utrecht, The Netherlands |
-| **Chamber of Commerce (KVK)** | 90127811 |
+| **Chamber of Commerce (KVK)** | 98203045 |
 | **Website** | [1vision365.com](https://1vision365.com) |
 | **Contact** | [info@1vision365.com](mailto:info@1vision365.com) |
 

@@ -59,7 +59,9 @@ Before posting, the PrintVis Job Costing Worksheet shows the description of the 
 
 ### Idle Time Registration
 
-Search for **Idle Time Registration**, or choose **Idle Time Registrations** on the electronic job ticket. The page lists the idle time registrations with the cost center, order and job, start and end time, duration, work code, section, idle type, reason code, comment and machine counter. Use **Toggle No Comments Only** to show only the registrations that still need a comment. Use **Toggle Show Processed** to show or hide processed registrations. **Delete** removes a registration.
+Search for **Idle Time Registration**, or choose **Idle Time Registrations** on the electronic job ticket. The page lists the idle time registrations with the cost center, order and job, start and end time, duration, work code, section, idle type, reason code, comment and machine counter. Use **Toggle No Comments Only** to show only the registrations that still need a comment. Use **Toggle Show Processed** to show or hide processed registrations.
+
+Use **Delete** to remove the selected registrations, together with their comment text. You need delete permission on the idle time registration table, otherwise the action is not shown. Business Central asks for confirmation first and warns that the deletion cannot be undone. Processed registrations may already have been used for job costing. They can only be deleted when debug mode is on; Business Central shows an error if your selection contains a processed registration and debug mode is off. TODO: verify with developer how a user turns on debug mode.
 
 ### Enhanced idle time registration
 

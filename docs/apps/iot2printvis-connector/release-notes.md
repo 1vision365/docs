@@ -15,6 +15,17 @@ Newest first.
 - Idle time registration and the automatic switch to production now use the status of the device's **Counter Channel**. Previously the connector took the first status record of the device, so a stale record on another channel, last updated long ago and still marked as stopped, could start idle time that never closed while the counter kept counting. If the counter channel has no status record yet, or no counter channel is set (-1), the first status record is used as before.
 - A machine without a linked cost center, or a cost center that no longer matches, no longer uses the idle time settings of the previously checked machine.
 
+## 28.5.509 — 28 December 2026
+
+### Improved
+
+- **Delete** on the Idle Time Registration page is now available to every user with delete permission on the idle time registration table, no longer only in debug mode. Business Central asks for confirmation before it deletes. Processed registrations can still only be deleted in debug mode.
+- Deleting an idle time registration now also deletes its comment text.
+
+### Fixed
+
+- On a waste entry (a shop floor entry with an **Extra Work Code**), **Extra Used Qty.** now follows the quantity that is calculated with the **Conversion Factor** of the CIM device. Previously it kept the raw counter difference.
+
 ## 28.5.501 — 14 December 2026
 
 ### New
